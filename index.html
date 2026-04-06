@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>日常袜事务所 | 一双不必比较的基础袜</title>
+    <meta
+      name="description"
+      content="只卖一款基础袜，只留下黑、白、灰三种颜色。把买袜子这件事重新做回一件安静的小事。"
+    />
+    <meta name="theme-color" content="#f5ecdf" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://everyday-socks-demo.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="日常袜事务所" />
+    <meta property="og:url" content="https://everyday-socks-demo.vercel.app/" />
+    <meta property="og:title" content="日常袜事务所 | 一双不必比较的基础袜" />
+    <meta
+      property="og:description"
+      content="没有复杂促销，没有推荐流，只留下一双足够舒服、足够耐穿、足够日常的基础袜。"
+    />
+    <meta property="og:image" content="./assets/og-cover.svg" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@everydaysocks" />
+    <meta name="twitter:title" content="日常袜事务所 | 一双不必比较的基础袜" />
+    <meta
+      name="twitter:description"
+      content="把买袜子这件事重新做回一件安静的小事。"
+    />
+    <meta name="twitter:image" content="./assets/og-cover.svg" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="product">
+    <div class="site-noise"></div>
+    <div class="page-shell">
+      <header class="site-header site-header-home">
+        <a class="brand" href="./index.html" aria-label="日常袜事务所首页">
+          <span class="brand-mark"></span>
+          <span>
+            <strong>日常袜事务所</strong>
+            <small>everyday socks, quietly made</small>
+          </span>
+        </a>
+
+        <nav class="top-nav" aria-label="页面导航">
+          <a href="#product">商品</a>
+          <a href="#philosophy">理念</a>
+          <a href="#details">细节</a>
+          <a href="#faq">常见问题</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="ghost-link" href="./order.html">查看订单</a>
+        </div>
+      </header>
+
+      <main class="home-stack">
+        <section class="hero-section" id="product">
+          <div class="hero-copy">
+            <p class="eyebrow">Only one pair, only necessary choices</p>
+            <h1>把买袜子这件事，重新做回一件安静的小事。</h1>
+            <p class="lead">
+              我们只卖一款通用基础袜。没有分类墙，没有推荐流，没有把人拽进更大选择题的
+              购物机制。只留下黑、白、灰三种最常穿的颜色，和一条足够短、足够清楚的购买路径。
+            </p>
+
+            <div class="hero-meta">
+              <div>
+                <span class="meta-label">固定售价</span>
+                <strong>15 元 / 5 双</strong>
+              </div>
+              <div>
+                <span class="meta-label">适用场景</span>
+                <strong>通勤 · 居家 · 日常外出</strong>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="inline-link" href="#purchase-panel">直接选颜色</a>
+              <a class="inline-link subtle" href="#philosophy">先看看我们为什么这样卖</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="scene-card scene-card-home">
+              <div class="scene-orb orb-one"></div>
+              <div class="scene-orb orb-two"></div>
+              <div class="scene-orb orb-three"></div>
+
+              <div class="scene-note scene-note-left">
+                <span>四季可穿，尽量不打扰你的衣柜</span>
+              </div>
+
+              <div class="sock-display" id="sock-display" data-sock-display data-color="black">
+                <div class="sock-figure sock-left">
+                  <span class="sock-cuff"></span>
+                  <span class="sock-leg"></span>
+                  <span class="sock-foot"></span>
+                </div>
+                <div class="sock-figure sock-right">
+                  <span class="sock-cuff"></span>
+                  <span class="sock-leg"></span>
+                  <span class="sock-foot"></span>
+                </div>
+              </div>
+
+              <div class="scene-note scene-note-right">
+                <span id="scene-color-note">黑色，像默认答案一样稳妥。</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="trust-strip">
+          <article>
+            <span class="trust-index">01</span>
+            <p>只卖一款，把“选什么”缩成一个动作</p>
+          </article>
+          <article>
+            <span class="trust-index">02</span>
+            <p>固定价格，不把你留在促销机制里打转</p>
+          </article>
+          <article>
+            <span class="trust-index">03</span>
+            <p>先完成支付，再补地址，路径更短也更干净</p>
+          </article>
+        </section>
+
+        <section class="purchase-section" id="purchase-panel">
+          <div class="purchase-panel">
+            <div class="panel-head">
+              <p class="eyebrow">Purchase</p>
+              <h2>颜色选定，这笔购买就算开始了。</h2>
+              <p>
+                一次只买一件商品，固定 5 双装，不做额外规格，不用你在尺码、套餐、满减和凑单里来回切换。
+              </p>
+            </div>
+
+            <div class="color-options" id="color-options" role="radiogroup" aria-label="袜子颜色">
+              <button
+                class="color-chip is-active"
+                type="button"
+                data-color="black"
+                aria-checked="true"
+              >
+                <span class="swatch swatch-black"></span>
+                <span class="chip-text">
+                  <strong>黑</strong>
+                  <small>像衣柜里的默认答案，适合每天抓起就穿</small>
+                </span>
+              </button>
+              <button class="color-chip" type="button" data-color="white" aria-checked="false">
+                <span class="swatch swatch-white"></span>
+                <span class="chip-text">
+                  <strong>白</strong>
+                  <small>更轻一点，也更清爽一点，适合明亮的日常搭配</small>
+                </span>
+              </button>
+              <button class="color-chip" type="button" data-color="gray" aria-checked="false">
+                <span class="swatch swatch-gray"></span>
+                <span class="chip-text">
+                  <strong>灰</strong>
+                  <small>介于存在感与低调之间，是最温和的一种中间色</small>
+                </span>
+              </button>
+            </div>
+
+            <div class="purchase-footer">
+              <div class="price-cluster">
+                <span class="price">15 元</span>
+                <span class="price-note">固定 5 双装，不支持加购、拼单与凑减</span>
+              </div>
+              <button class="primary-button" id="buy-now" type="button">立即购买</button>
+            </div>
+          </div>
+
+          <aside class="purchase-aside">
+            <div class="aside-card">
+              <p class="aside-label">这双袜子的性格</p>
+              <ul class="feature-list">
+                <li>基础中筒长度，适合多数日常鞋型</li>
+                <li>柔软透气，适合通勤和长时间穿着</li>
+                <li>不做夸张图案，尽量和各种衣物和平共处</li>
+              </ul>
+            </div>
+
+            <div class="aside-card warm">
+              <p class="aside-label">购买节奏</p>
+              <ol class="journey-list">
+                <li>选颜色</li>
+                <li>完成假支付演示</li>
+                <li>填写地址</li>
+                <li>查看订单状态</li>
+              </ol>
+            </div>
+          </aside>
+        </section>
+
+        <section class="editorial-grid" id="philosophy">
+          <article class="editorial-card editorial-card-large">
+            <p class="eyebrow">Brand Philosophy</p>
+            <h2>我们不是想把袜子卖得更复杂，而是想把购买变得更轻。</h2>
+            <p>
+              大多数时候，人们要的并不是“最特别的一双袜子”，而是“一双明天还会继续穿的袜子”。
+              日常袜事务所想留下的，就是这个朴素需求。我们愿意让页面更少，让信息更少，也让决定变得更快一点。
+            </p>
+          </article>
+
+          <article class="editorial-card">
+            <p class="story-index">01</p>
+            <h2>没有推荐算法</h2>
+            <p>你不会在这里被追着看“猜你喜欢”，也不会被不断推去下一件商品。</p>
+          </article>
+
+          <article class="editorial-card">
+            <p class="story-index">02</p>
+            <h2>没有复杂促销</h2>
+            <p>固定价格，固定规格。你在看到它的那一刻，就知道自己会支付什么。</p>
+          </article>
+        </section>
+
+        <section class="details-section" id="details">
+          <div class="details-head">
+            <p class="eyebrow">Details</p>
+            <h2>保留少量信息，但每一条都应该真正有用。</h2>
+          </div>
+
+          <div class="details-grid">
+            <article class="detail-card">
+              <span class="detail-kicker">Touch</span>
+              <h3>柔软，但不过分松垮</h3>
+              <p>适合长时间穿着，脚感轻，不会用“科技名词”代替真实穿着体验。</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-kicker">Fit</span>
+              <h3>通用版型</h3>
+              <p>不强调某一类极端场景，优先服务大多数人每天都会遇到的日常。</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-kicker">Routine</span>
+              <h3>一周刚好一组</h3>
+              <p>5 双固定装，不为了凑件数，也不为了制造更大的购买题目。</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-kicker">Look</span>
+              <h3>黑 / 白 / 灰</h3>
+              <p>从衣柜里最容易反复穿到的颜色出发，而不是从流行话题出发。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="quote-banner">
+          <p>
+            “我们不打算成为最大的袜子商店，只想成为那个你不用想太多就能买的地方。”
+          </p>
+        </section>
+
+        <section class="faq-section" id="faq">
+          <div class="details-head">
+            <p class="eyebrow">FAQ</p>
+            <h2>上线前，用户最常会问的几件事。</h2>
+          </div>
+
+          <div class="faq-grid">
+            <article class="faq-card">
+              <h3>为什么只有一种商品？</h3>
+              <p>因为这个 MVP 想验证的是“极简购买体验”，不是一个更大的 SKU 系统。</p>
+            </article>
+            <article class="faq-card">
+              <h3>为什么先支付再填地址？</h3>
+              <p>这是产品规则的一部分，先完成购买决策，再补足履约信息，让路径更短。</p>
+            </article>
+            <article class="faq-card">
+              <h3>会接真实支付和物流吗？</h3>
+              <p>当前版本不会。页面里的支付和物流都还是演示流程，用来验证产品方向。</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>日常袜事务所</strong>
+          <p>一双不必比较的基础袜，给每一天一个更轻的决定。</p>
+        </div>
+        <div class="footer-links">
+          <a href="#product">回到顶部</a>
+          <a href="./pay.html">直接进入支付页</a>
+          <a href="./order.html">查看订单页</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

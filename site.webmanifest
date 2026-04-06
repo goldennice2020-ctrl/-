@@ -1,0 +1,23 @@
+{
+  "name": "日常袜事务所",
+  "short_name": "日常袜",
+  "description": "一双不必比较的基础袜。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5ecdf",
+  "theme_color": "#f5ecdf",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

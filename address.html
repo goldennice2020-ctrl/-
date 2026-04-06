@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>填写收货地址 | 日常袜事务所</title>
+    <meta
+      name="description"
+      content="订单支付完成后，补全收货地址。当前为前端演示版，地址会保存在浏览器本地。"
+    />
+    <meta name="theme-color" content="#f5ecdf" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://everyday-socks-demo.vercel.app/address.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="日常袜事务所" />
+    <meta property="og:url" content="https://everyday-socks-demo.vercel.app/address.html" />
+    <meta property="og:title" content="填写收货地址 | 日常袜事务所" />
+    <meta
+      property="og:description"
+      content="把履约信息留在购买动作之后，让购买本身先发生。"
+    />
+    <meta property="og:image" content="./assets/og-cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@everydaysocks" />
+    <meta name="twitter:title" content="填写收货地址 | 日常袜事务所" />
+    <meta
+      name="twitter:description"
+      content="把履约信息留在购买动作之后，让购买本身先发生。"
+    />
+    <meta name="twitter:image" content="./assets/og-cover.svg" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="address">
+    <div class="site-noise"></div>
+    <div class="page-shell">
+      <header class="site-header compact">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark"></span>
+          <span>
+            <strong>日常袜事务所</strong>
+            <small>checkout / address</small>
+          </span>
+        </a>
+        <a class="ghost-link" href="./pay.html">返回支付页</a>
+      </header>
+
+      <main class="flow-layout">
+        <section class="flow-main">
+          <div class="flow-steps">
+            <span class="step-chip is-complete">1. 确认订单</span>
+            <span class="step-chip is-current">2. 填写地址</span>
+            <span class="step-chip">3. 订单状态</span>
+          </div>
+
+          <section class="page-intro">
+            <p class="eyebrow">Step 02</p>
+            <h1>填写收货地址</h1>
+            <p>订单已经支付。把地址补全后，我们就把这笔订单交给发货环节。</p>
+          </section>
+
+          <section class="info-card notice-card">
+            <p class="notice-title">订单已支付</p>
+            <p class="notice-copy">
+              当前仍是前端演示版，地址会保存在浏览器本地，方便你刷新之后继续查看。
+            </p>
+          </section>
+
+          <section class="info-card">
+            <div class="panel-head">
+              <p class="eyebrow">Delivery</p>
+              <h2>填写收货信息</h2>
+              <p>请尽量写完整，这样订单页看起来会更接近真实履约状态。</p>
+            </div>
+
+            <form class="address-form" id="address-form" novalidate>
+              <label>
+                <span>收货人</span>
+                <input id="name" name="name" type="text" placeholder="例如：林小姐" />
+              </label>
+              <label>
+                <span>手机号</span>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="numeric"
+                  placeholder="请输入 11 位手机号"
+                />
+              </label>
+              <label>
+                <span>收货地址</span>
+                <textarea
+                  id="address"
+                  name="address"
+                  rows="4"
+                  placeholder="省市区 + 街道门牌 + 楼栋房号"
+                ></textarea>
+              </label>
+
+              <p class="form-message" id="address-message" aria-live="polite"></p>
+              <button class="primary-button" type="submit">保存地址</button>
+            </form>
+          </section>
+        </section>
+
+        <aside class="flow-aside">
+          <div class="aside-card">
+            <p class="aside-label">为什么把地址留在后面</p>
+            <p class="aside-copy">
+              因为这个产品想验证的是“最短购买闭环”。先完成支付决策，再补履约信息，会更快抵达下单那一刻。
+            </p>
+          </div>
+
+          <div class="aside-card warm">
+            <p class="aside-label">填写建议</p>
+            <ul class="feature-list compact-list">
+              <li>建议填写真实收件人姓名</li>
+              <li>手机号会用于订单页展示</li>
+              <li>详细地址建议包含楼栋和房号</li>
+            </ul>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

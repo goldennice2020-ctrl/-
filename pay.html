@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>确认订单 | 日常袜事务所</title>
+    <meta
+      name="description"
+      content="确认你挑中的那双基础袜。当前为前端演示版，不会发起真实扣款。"
+    />
+    <meta name="theme-color" content="#f5ecdf" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://everyday-socks-demo.vercel.app/pay.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="日常袜事务所" />
+    <meta property="og:url" content="https://everyday-socks-demo.vercel.app/pay.html" />
+    <meta property="og:title" content="确认订单 | 日常袜事务所" />
+    <meta
+      property="og:description"
+      content="把确认订单做得更安静一点，只保留真正该确认的信息。"
+    />
+    <meta property="og:image" content="./assets/og-cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@everydaysocks" />
+    <meta name="twitter:title" content="确认订单 | 日常袜事务所" />
+    <meta
+      name="twitter:description"
+      content="把确认订单做得更安静一点，只保留真正该确认的信息。"
+    />
+    <meta name="twitter:image" content="./assets/og-cover.svg" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="pay">
+    <div class="site-noise"></div>
+    <div class="page-shell">
+      <header class="site-header compact">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark"></span>
+          <span>
+            <strong>日常袜事务所</strong>
+            <small>checkout / payment</small>
+          </span>
+        </a>
+        <a class="ghost-link" href="./index.html">返回商品页</a>
+      </header>
+
+      <main class="flow-layout">
+        <section class="flow-main">
+          <div class="flow-steps">
+            <span class="step-chip is-current">1. 确认订单</span>
+            <span class="step-chip">2. 填写地址</span>
+            <span class="step-chip">3. 订单状态</span>
+          </div>
+
+          <section class="page-intro">
+            <p class="eyebrow">Step 01</p>
+            <h1>确认订单</h1>
+            <p>这里不做复杂结算，只保留真正需要确认的那几件事。</p>
+          </section>
+
+          <section class="info-card order-summary elevated-card">
+            <div class="summary-visual">
+              <div class="mini-sock-display" id="pay-sock-display" data-sock-display data-color="black">
+                <div class="sock-figure sock-left">
+                  <span class="sock-cuff"></span>
+                  <span class="sock-leg"></span>
+                  <span class="sock-foot"></span>
+                </div>
+                <div class="sock-figure sock-right">
+                  <span class="sock-cuff"></span>
+                  <span class="sock-leg"></span>
+                  <span class="sock-foot"></span>
+                </div>
+              </div>
+            </div>
+            <div class="summary-copy">
+              <p class="meta-label">商品摘要</p>
+              <h2>通用基础袜</h2>
+              <p id="pay-color-label">颜色：黑</p>
+              <p>数量：5 双</p>
+              <strong class="summary-price">15 元</strong>
+            </div>
+          </section>
+
+          <section class="info-card">
+            <div class="panel-head">
+              <p class="eyebrow">Payment Method</p>
+              <h2>选择支付方式</h2>
+              <p>当前为演示流程，不会发起真实扣款。</p>
+            </div>
+
+            <div class="payment-options" id="payment-options">
+              <label class="payment-card is-active">
+                <input type="radio" name="paymentMethod" value="wechat" checked />
+                <span>
+                  <strong>微信支付</strong>
+                  <small>更接近日常移动端购买场景</small>
+                </span>
+              </label>
+              <label class="payment-card">
+                <input type="radio" name="paymentMethod" value="alipay" />
+                <span>
+                  <strong>支付宝</strong>
+                  <small>保留一个熟悉的备用选择</small>
+                </span>
+              </label>
+            </div>
+
+            <div class="total-row">
+              <span>总计</span>
+              <strong>15 元</strong>
+            </div>
+
+            <button class="primary-button" id="pay-button" type="button">立即支付</button>
+            <p class="helper-text" id="pay-status-text">支付成功后进入地址填写页。</p>
+          </section>
+        </section>
+
+        <aside class="flow-aside">
+          <div class="aside-card">
+            <p class="aside-label">购买说明</p>
+            <ul class="feature-list compact-list">
+              <li>单次订单固定为 1 件商品</li>
+              <li>商品规格固定为 5 双装</li>
+              <li>完成支付后再填写收货地址</li>
+            </ul>
+          </div>
+
+          <div class="aside-card warm">
+            <p class="aside-label">品牌备注</p>
+            <p class="aside-copy">
+              我们刻意把这个页面做得安静。支付页应该承担“确认”的职责，而不是在最后一刻继续制造新的选择。
+            </p>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

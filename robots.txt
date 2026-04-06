@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://everyday-socks-demo.vercel.app/sitemap.xml

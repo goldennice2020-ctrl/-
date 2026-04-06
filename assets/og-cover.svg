@@ -1,0 +1,43 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F7ECDD"/>
+  <rect x="34" y="34" width="1132" height="562" rx="38" fill="#FFF8F1"/>
+  <circle cx="206" cy="146" r="118" fill="#FFFFFF" fill-opacity="0.88"/>
+  <circle cx="951" cy="164" r="148" fill="#D9B693" fill-opacity="0.34"/>
+  <circle cx="866" cy="473" r="196" fill="#8D7562" fill-opacity="0.12"/>
+  <rect x="102" y="96" width="20" height="20" rx="10" fill="url(#paint0_linear_4_2)"/>
+  <text x="146" y="111" fill="#241D16" font-size="34" font-family="'Baskerville Old Face','Songti SC',serif" font-weight="600">
+    日常袜事务所
+  </text>
+  <text x="146" y="144" fill="#6E645B" font-size="20" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    everyday socks, quietly made
+  </text>
+  <text x="102" y="264" fill="#241D16" font-size="76" font-family="'Baskerville Old Face','Songti SC',serif" font-weight="600">
+    一双不必比较的基础袜
+  </text>
+  <text x="102" y="324" fill="#6E645B" font-size="28" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    只卖一款，只留下黑、白、灰三种颜色。
+  </text>
+  <text x="102" y="366" fill="#6E645B" font-size="28" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    把买袜子这件事重新做回一件安静的小事。
+  </text>
+  <rect x="102" y="426" width="190" height="60" rx="30" fill="#FFF8F1" stroke="#DCC0A3"/>
+  <text x="136" y="464" fill="#B36743" font-size="24" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    15 元 / 5 双
+  </text>
+  <rect x="781" y="103" width="128" height="338" rx="64" fill="#2B2A2E"/>
+  <rect x="798" y="91" width="94" height="42" rx="21" fill="#2B2A2E"/>
+  <rect x="747" y="383" width="136" height="116" rx="54" transform="rotate(10 747 383)" fill="#2B2A2E"/>
+  <rect x="914" y="127" width="128" height="338" rx="64" transform="rotate(8 914 127)" fill="#8F8A84"/>
+  <rect x="930" y="114" width="94" height="42" rx="21" transform="rotate(8 930 114)" fill="#8F8A84"/>
+  <rect x="904" y="421" width="136" height="116" rx="54" transform="rotate(18 904 421)" fill="#8F8A84"/>
+  <rect x="744" y="514" width="360" height="62" rx="22" fill="#FFF4E9"/>
+  <text x="781" y="552" fill="#6E645B" font-size="24" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    没有推荐流，没有复杂促销，只有一条更短的购买路径。
+  </text>
+  <defs>
+    <linearGradient id="paint0_linear_4_2" x1="102" y1="96" x2="122" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CB8256"/>
+      <stop offset="1" stop-color="#5D5044"/>
+    </linearGradient>
+  </defs>
+</svg>
